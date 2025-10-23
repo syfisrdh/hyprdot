@@ -27,12 +27,15 @@
             "1": "1",
             "2": "2",
             "3": "3",
-            "4": "4",
-            "5": "5",
         },
+           "separate-outputs": true,
            "persistent-workspaces": {
-                 "*": 5, // 5 workspaces by default on every monitor
-                 "HDMI-A-2": 3 // but only three on HDMI-A-1
+
+                //"DP-2": [1,2,3],
+                //"DP-1": [6,7,8]
+                "*": 2, // 5 workspaces by default on every monitor
+                "DP-1": 2, // but only three on HDMI-A-1
+                "DP-2": 2 // but only three on HDMI-A-1
            }
     },
 
@@ -78,9 +81,9 @@
     "network": {
         // "interface": "wlp2*", // (Optional) To force the use of this interface
         "format-wifi": "{essid}  ",
-        "format-ethernet": "{ipaddr}/{cidr} ",
-        "tooltip-format": "{ifname} via {gwaddr} ",
-        "format-linked": "{ifname} (No IP) ",
+        "format-ethernet": "{ipaddr}/{cidr} 󰈀",
+        "tooltip-format": "{ifname} via {gwaddr} ",
+        "format-linked": "{ifname} (No IP) ",
         "format-disconnected": "Disconnected ⚠",
         "format-alt": "{ifname}: {ipaddr}/{cidr}"
     },
@@ -109,7 +112,7 @@
         "max-length": 40,
         "format-icons": {
             "spotify": " ",
-            "default": "🎜"
+            "default": ""
         },
         "escape": true,
         "exec": "$HOME/.config/waybar/mediaplayer.py 2> /dev/null" // Script in resources folder
